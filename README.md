@@ -17,10 +17,10 @@ Here are some ideas to get you started:
 
 - CS 自救指南 CS First Aid: A Vital Guide for CSE Students https://github.com/AndyBRoswell/cs-first-aid
   - main:
+    - ⭐https://cs-first-aid.pages.dev/
     - https://cs-first-aid.netlify.app/
-    - https://cs-first-aid.pages.dev/
   - dev:
-    - https://cs-first-aid-dev.pages.dev/
+    - ⭐https://cs-first-aid-dev.pages.dev/
 
 # Introduction
 
